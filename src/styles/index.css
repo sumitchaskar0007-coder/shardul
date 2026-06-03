@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App global tweaks */
+:root {
+	--brand: #410445;
+}
+
+html:focus-within {
+	scroll-behavior: smooth;
+}
+
+body {
+	@apply text-gray-800;
+}
+
+.container-responsive {
+	@apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+
+/* Blog content styles */
+.blog-content {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+.blog-content .drop-cap {
+  float: left;
+  font-size: 68px;
+  line-height: 0.8;
+  font-weight: 700;
+  margin-right: 12px;
+  margin-top: 6px;
+  color: #1a1a1a;
+  font-family: 'Georgia', 'Playfair Display', serif;
+}
+
+@media (max-width: 768px) {
+  .blog-content .drop-cap {
+    font-size: 52px;
+    margin-right: 8px;
+  }
+}
+
+/* Drop Cap for first letter */
+.drop-cap {
+  font-size: 4.5rem;
+  font-weight: 700;
+  float: left;
+  line-height: 0.8;
+  margin-right: 0.5rem;
+  margin-top: 0.1rem;
+  margin-bottom: 0.1rem;
+  font-family: 'Georgia', 'Playfair Display', serif;
+  color: #1a56db;
+}
+
+@media (min-width: 768px) {
+  .drop-cap {
+    font-size: 5.5rem;
+  }
+}
+
+/* Quote block styling */
+blockquote {
+  background: linear-gradient(to right, #f3f4f6, transparent);
+  padding: 1.5rem 2rem;
+  border-radius: 0.5rem;
+  margin: 2rem 0;
+  font-style: italic;
+  border-left: 4px solid #3b82f6;
+}
+
+/* Highlight box styling */
+.highlight-box {
+  background-color: #fef9e6;
+  border-left: 4px solid #f59e0b;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+/* Image captions */
+figure figcaption {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
