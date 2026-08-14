@@ -8,60 +8,59 @@ export default function Udan() {
 
   const udanData = {
     1: {
-      title: "Udan 1 – Legal Awareness",
-      description:
-        "Udan 1 focuses on building a strong foundation of legal awareness among students by introducing basic concepts of law, justice, and civic responsibility.",
+      title: "Udan 1",
+      description:"",
       image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 1.pdf",
     },
     2: {
-      title: "Udan 2 – Constitutional Values",
-      description:
-        "Udan 2 introduces students to constitutional values, fundamental rights, duties, and the importance of justice in a democratic society.",
+      title: "Udan 2",
+      description:"",
       image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 2.pdf",
     },
     3: {
-      title: "Udan 3 – Community Legal Literacy",
-      description:
-        "Udan 3 emphasizes community engagement and legal literacy programs aimed at spreading awareness and social responsibility.",
+      title: "Udan 3",
+      description:"",
       image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 3.pdf",
     },
     4: {
-      title: "Udan 4 – Professional Orientation",
-      description:
-        "Udan 4 provides professional orientation for students aspiring to pursue careers in advocacy, judiciary, and corporate law.",
-      image: "/assets/books/udan.png",
+      title: "Udan 4",
+      description:"",
+image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 4.pdf",
     },
     5: {
-      title: "Udan 5 – Judicial Exposure",
-      description:
-        "Udan 5 offers practical exposure to courts, legal institutions, and judicial processes to bridge theory and practice.",
+      title: "Udan 5",
+      description:"",
+
       image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 5.pdf",
     },
     6: {
-      title: "Udan 6 – Legal Drafting & Research",
-      description:
-        "Udan 6 develops essential legal drafting, documentation, and research skills required for professional legal practice.",
+      title: "Udan 6",
+      description:"",
       image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 6.pdf",
     },
     7: {
-      title: "Udan 7 – Moot Court Training",
-      description:
-        "Udan 7 focuses on practical advocacy training through moot courts, mock trials, and case simulations.",
+      title: "Udan 7",
+      description:"",
       image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 7.pdf",
     },
     8: {
-      title: "Udan 8 – Leadership & Ethics",
-      description:
-        "Udan 8 emphasizes leadership development, ethical values, and preparation for long-term success in the legal profession.",
+      title: "Udan 8",
+      description:"",
       image: "/assets/books/udan.png",
       pdf: "/assets/books/Udan 8.pdf",
+    },
+    9: {
+      title: "Udan 9",
+      description:"",
+      image: "/assets/books/udan.png",
+      pdf: "/assets/books/Udan9.pdf",
     },
   };
 
